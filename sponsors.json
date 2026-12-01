@@ -56,6 +56,14 @@
 		"org": false
 	},
 	{
+		"name": "tanahiro2010",
+		"login": "tanahiro2010",
+		"avatar": "https://avatars.githubusercontent.com/u/129029050?u=72df631c4724fabf2d4bb9e4f64e0449598b5f6d&v=4",
+		"amount": 5,
+		"link": "https://github.com/tanahiro2010",
+		"org": false
+	},
+	{
 		"name": "Kazuki Yamada",
 		"login": "yamadashy",
 		"avatar": "https://avatars.githubusercontent.com/u/5019072?u=260263b46edf71d9b94c9ab1a1d449f849854c3b&v=4",
@@ -96,14 +104,6 @@
 		"org": false
 	},
 	{
-		"name": "Theo Browne",
-		"login": "t3dotgg",
-		"avatar": "https://avatars.githubusercontent.com/u/6751787?u=e0c12e160dc03a1b0164b73de66b917e239cb6b4&v=4",
-		"amount": 4,
-		"link": "https://github.com/t3dotgg",
-		"org": false
-	},
-	{
 		"name": "Kei Nakayama",
 		"login": "kexi",
 		"avatar": "https://avatars.githubusercontent.com/u/350671?u=5f1550c21d0609f2c89ef22e46203782e7564d01&v=4",
@@ -125,6 +125,14 @@
 		"avatar": "https://avatars.githubusercontent.com/u/161468434?u=5bc0876085118658b7c3d67a670f103c82fa0d5c&v=4",
 		"amount": 4,
 		"link": "https://github.com/tomiyamaluca",
+		"org": false
+	},
+	{
+		"name": "Yusuke Saito",
+		"login": "ysaito8015",
+		"avatar": "https://avatars.githubusercontent.com/u/3502978?u=ca98bf67f04d67080df0feeaa6f007fad51d273f&v=4",
+		"amount": 4,
+		"link": "https://github.com/ysaito8015",
 		"org": false
 	},
 	{
@@ -261,6 +269,14 @@
 		"avatar": "https://avatars.githubusercontent.com/u/6899199?u=30d268b0db5ab918c7aee9424d278109e65997f3&v=4",
 		"amount": -1,
 		"link": "https://github.com/akchan",
+		"org": false
+	},
+	{
+		"name": "Theo Browne",
+		"login": "t3dotgg",
+		"avatar": "https://avatars.githubusercontent.com/u/6751787?u=e0c12e160dc03a1b0164b73de66b917e239cb6b4&v=4",
+		"amount": -1,
+		"link": "https://github.com/t3dotgg",
 		"org": false
 	},
 	{
@@ -493,14 +509,6 @@
 		"avatar": "https://avatars.githubusercontent.com/u/6247314?v=4",
 		"amount": -1,
 		"link": "https://github.com/vintersnow",
-		"org": false
-	},
-	{
-		"name": "Yusuke Saito",
-		"login": "ysaito8015",
-		"avatar": "https://avatars.githubusercontent.com/u/3502978?u=ca98bf67f04d67080df0feeaa6f007fad51d273f&v=4",
-		"amount": -1,
-		"link": "https://github.com/ysaito8015",
 		"org": false
 	},
 	{
