@@ -22,9 +22,11 @@ pnpm run typecheck            # Type check with tsc
 pnpm run lint                 # Lint with oxlint
 pnpm run format               # Format with oxfmt
 pnpm run format:check         # Check formatting
-nix flake check               # Run all Nix checks (treefmt, pre-commit, typos, gitleaks)
+nix flake check               # Run all Nix checks (treefmt, repo-hooks, typos, gitleaks)
 nix run                       # Run the default app (install deps + update sponsors)
 ```
+
+Git hooks (treefmt, gitleaks) are set up by `nix develop` and run through hk as config-based hooks, which need Git 2.54 or later. This applies to whichever Git makes the commit, including one bundled with an editor; older Git skips the hooks silently, and `nix develop` warns when the `git` on `PATH` is too old. `nix flake check` in CI still runs treefmt and gitleaks.
 
 ## Project Structure
 
@@ -33,7 +35,7 @@ nix run                       # Run the default app (install deps + update spons
 ├── flake.nix                 # Nix flake entry point (inputs + imports)
 ├── nix/
 │   ├── treefmt.nix           # Formatter config (nixfmt, deadnix, statix, oxfmt)
-│   ├── git-hooks.nix         # Pre-commit hooks (gitleaks, treefmt)
+│   ├── repo-hooks.nix        # Git hooks run by hk (treefmt, gitleaks)
 │   ├── checks.nix            # Flake checks (typos, gitleaks)
 │   ├── devshell.nix          # Dev shell packages
 │   └── apps.nix              # Default app (sponsor generation)
