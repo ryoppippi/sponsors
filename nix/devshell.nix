@@ -12,9 +12,10 @@ _: {
           typos-lsp
           gitleaks
           nixd
+          config.repo-hooks.runner
         ];
         shellHook = ''
-          ${config.pre-commit.installationScript}
+          ${config.repo-hooks.shellHook}
           pnpm install --frozen-lockfile
         '';
       };
