@@ -26,6 +26,8 @@ nix flake check               # Run all Nix checks (treefmt, repo-hooks, typos, 
 nix run                       # Run the default app (install deps + update sponsors)
 ```
 
+Git hooks (treefmt, gitleaks) are set up by `nix develop` and run through hk as config-based hooks, which need Git 2.54 or later. This applies to whichever Git makes the commit, including one bundled with an editor; older Git skips the hooks silently, and `nix develop` warns when the `git` on `PATH` is too old. `nix flake check` in CI still runs treefmt and gitleaks.
+
 ## Project Structure
 
 ```
