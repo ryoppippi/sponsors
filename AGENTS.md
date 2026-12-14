@@ -39,7 +39,7 @@ Git hooks (treefmt, gitleaks) are set up by `nix develop` and run through hk as 
 │   ├── checks.nix            # Flake checks (typos, gitleaks)
 │   ├── devshell.nix          # Dev shell packages
 │   └── apps.nix              # Default app (sponsor generation)
-├── sponsor.config.ts         # SponsorKit configuration (tiers, rendering)
+├── sponsorkit.config.ts      # SponsorKit configuration (tiers, rendering)
 ├── sponsors.svg/png          # Generated sponsor visualisations
 └── sponsors.json             # Exported sponsor data
 ```
