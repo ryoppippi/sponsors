@@ -64,19 +64,19 @@
 		"org": false
 	},
 	{
-		"name": "tanahiro2010",
-		"login": "tanahiro2010",
-		"avatar": "https://avatars.githubusercontent.com/u/129029050?u=72df631c4724fabf2d4bb9e4f64e0449598b5f6d&v=4",
-		"amount": 5,
-		"link": "https://github.com/tanahiro2010",
-		"org": false
-	},
-	{
 		"name": "Kazuki Yamada",
 		"login": "yamadashy",
 		"avatar": "https://avatars.githubusercontent.com/u/5019072?u=260263b46edf71d9b94c9ab1a1d449f849854c3b&v=4",
 		"amount": 5,
 		"link": "https://github.com/yamadashy",
+		"org": false
+	},
+	{
+		"name": "tanahiro2010",
+		"login": "tanahiro2010",
+		"avatar": "https://avatars.githubusercontent.com/u/129029050?u=72df631c4724fabf2d4bb9e4f64e0449598b5f6d&v=4",
+		"amount": 4,
+		"link": "https://github.com/tanahiro2010",
 		"org": false
 	},
 	{
